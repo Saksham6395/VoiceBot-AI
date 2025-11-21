@@ -1,0 +1,6 @@
+speechrecognition
+gtts
+simpleaudio
+torch
+transformers
+requests
